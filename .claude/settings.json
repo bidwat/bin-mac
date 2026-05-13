@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild *)",
+      "Bash(xcrun *)",
+      "Bash(swift *)",
+      "Bash(swiftc *)",
+      "Bash(xcrun simctl *)",
+      "Bash(instruments *)",
+      "Bash(open *)",
+      "Bash(plutil *)",
+      "Bash(xattr *)",
+      "Bash(ditto *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(mkdir *)",
+      "Bash(rm *)",
+      "Bash(find *)",
+      "Bash(grep *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "WebSearch",
+      "WebFetch"
+    ]
+  }
+}
